@@ -1,0 +1,15 @@
+/Users/irvingquiroz/Documents/JobBoardApi/JobBoard.Application/bin/Debug/net9.0/JobBoard.Application.deps.json
+/Users/irvingquiroz/Documents/JobBoardApi/JobBoard.Application/bin/Debug/net9.0/JobBoard.Application.dll
+/Users/irvingquiroz/Documents/JobBoardApi/JobBoard.Application/bin/Debug/net9.0/JobBoard.Application.pdb
+/Users/irvingquiroz/Documents/JobBoardApi/JobBoard.Application/bin/Debug/net9.0/JobBoard.Domain.dll
+/Users/irvingquiroz/Documents/JobBoardApi/JobBoard.Application/bin/Debug/net9.0/JobBoard.Domain.pdb
+/Users/irvingquiroz/Documents/JobBoardApi/JobBoard.Application/obj/Debug/net9.0/JobBoard.Application.csproj.AssemblyReference.cache
+/Users/irvingquiroz/Documents/JobBoardApi/JobBoard.Application/obj/Debug/net9.0/JobBoard.Application.GeneratedMSBuildEditorConfig.editorconfig
+/Users/irvingquiroz/Documents/JobBoardApi/JobBoard.Application/obj/Debug/net9.0/JobBoard.Application.AssemblyInfoInputs.cache
+/Users/irvingquiroz/Documents/JobBoardApi/JobBoard.Application/obj/Debug/net9.0/JobBoard.Application.AssemblyInfo.cs
+/Users/irvingquiroz/Documents/JobBoardApi/JobBoard.Application/obj/Debug/net9.0/JobBoard.Application.csproj.CoreCompileInputs.cache
+/Users/irvingquiroz/Documents/JobBoardApi/JobBoard.Application/obj/Debug/net9.0/JobBoard.93A6DEA3.Up2Date
+/Users/irvingquiroz/Documents/JobBoardApi/JobBoard.Application/obj/Debug/net9.0/JobBoard.Application.dll
+/Users/irvingquiroz/Documents/JobBoardApi/JobBoard.Application/obj/Debug/net9.0/refint/JobBoard.Application.dll
+/Users/irvingquiroz/Documents/JobBoardApi/JobBoard.Application/obj/Debug/net9.0/JobBoard.Application.pdb
+/Users/irvingquiroz/Documents/JobBoardApi/JobBoard.Application/obj/Debug/net9.0/ref/JobBoard.Application.dll

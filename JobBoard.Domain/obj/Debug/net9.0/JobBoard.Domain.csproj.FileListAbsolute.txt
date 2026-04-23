@@ -1,0 +1,11 @@
+/Users/irvingquiroz/Documents/JobBoardApi/JobBoard.Domain/bin/Debug/net9.0/JobBoard.Domain.deps.json
+/Users/irvingquiroz/Documents/JobBoardApi/JobBoard.Domain/bin/Debug/net9.0/JobBoard.Domain.dll
+/Users/irvingquiroz/Documents/JobBoardApi/JobBoard.Domain/bin/Debug/net9.0/JobBoard.Domain.pdb
+/Users/irvingquiroz/Documents/JobBoardApi/JobBoard.Domain/obj/Debug/net9.0/JobBoard.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/irvingquiroz/Documents/JobBoardApi/JobBoard.Domain/obj/Debug/net9.0/JobBoard.Domain.AssemblyInfoInputs.cache
+/Users/irvingquiroz/Documents/JobBoardApi/JobBoard.Domain/obj/Debug/net9.0/JobBoard.Domain.AssemblyInfo.cs
+/Users/irvingquiroz/Documents/JobBoardApi/JobBoard.Domain/obj/Debug/net9.0/JobBoard.Domain.csproj.CoreCompileInputs.cache
+/Users/irvingquiroz/Documents/JobBoardApi/JobBoard.Domain/obj/Debug/net9.0/JobBoard.Domain.dll
+/Users/irvingquiroz/Documents/JobBoardApi/JobBoard.Domain/obj/Debug/net9.0/refint/JobBoard.Domain.dll
+/Users/irvingquiroz/Documents/JobBoardApi/JobBoard.Domain/obj/Debug/net9.0/JobBoard.Domain.pdb
+/Users/irvingquiroz/Documents/JobBoardApi/JobBoard.Domain/obj/Debug/net9.0/ref/JobBoard.Domain.dll
